@@ -17,7 +17,6 @@ def my_scope():
 	sleep(1.5)
 	print("It may take a while to add, because this system relies on Legacy Single-Threading...")
 	sleep(1.5)
-	print("Here it goes!..")
 	sleep(1)
 	print("")
 	print("ANSWER 👇")

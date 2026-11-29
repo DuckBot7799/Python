@@ -1,7 +1,11 @@
-def function(**boy):
-	print("That boy's first name is " + boy["first"] + ". His last name is " + boy["last"])
+from time import sleep
 
+def function():
+    while True:
+        n = 0
+        print(n + 1)
+        sleep(0.5)
+        print(n + 1)
+        break
 
-function(first="Gavin", last="Doe")
-
-
+function()
